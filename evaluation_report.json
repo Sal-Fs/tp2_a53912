@@ -1,0 +1,20 @@
+{
+    "Estrategia_A": {
+        "JSON_Parse_Rate_pct": 0.0,
+        "Issue_Detection_Rate_pct": 0.0,
+        "False_Positive_Rate_pct": 0.0,
+        "Severity_Accuracy_pct": 0.0
+    },
+    "Estrategia_B": {
+        "JSON_Parse_Rate_pct": 0.0,
+        "Issue_Detection_Rate_pct": 0.0,
+        "False_Positive_Rate_pct": 0.0,
+        "Severity_Accuracy_pct": 0.0
+    },
+    "Estrategia_C": {
+        "JSON_Parse_Rate_pct": 0.0,
+        "Issue_Detection_Rate_pct": 0.0,
+        "False_Positive_Rate_pct": 0.0,
+        "Severity_Accuracy_pct": 0.0
+    }
+}

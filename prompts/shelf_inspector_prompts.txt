@@ -1,0 +1,21 @@
+=== ESTRATÉGIA A (Zero-Shot) ===
+És um inspetor de retalho. Analisa esta imagem de prateleira.
+Gera o output ESTRITAMENTE no formato JSON exigido.
+
+=== ESTRATÉGIA B (Chain-of-Thought) ===
+És um inspetor de retalho. Analisa esta imagem seguindo estritamente estes passos mentais:
+1. Descreve o que vês na prateleira superior, média e inferior.
+2. Procura ativamente por espaços vazios (gaps).
+3. Verifica se há produtos fora do sítio, caídos ou danificados.
+4. Avalia a percentagem de preenchimento global.
+5. Só depois desta análise, converte as tuas conclusões para o formato JSON final.
+
+=== ESTRATÉGIA C (Few-Shot) ===
+És um inspetor de retalho. Analisa a imagem com base neste padrão de exemplos de inspeções passadas:
+EXEMPLO 1 (Prateleira OK):
+- Observação: Prateleira com garrafas de água alinhadas, fill rate 95%, sem problemas visíveis.
+- Resultado esperado: overall_status="ok", issues=[], shelf_fill_rate=0.95.
+EXEMPLO 2 (Prateleira Vazia):
+- Observação: Buraco grande na secção de laticínios, prateleira média direita vazia.
+- Resultado esperado: overall_status="critical", issues=[{type: "empty_shelf", severity: "high"}], shelf_fill_rate=0.60.
+Agora aplica a mesma lógica à imagem fornecida.

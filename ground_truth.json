@@ -1,0 +1,83 @@
+{
+  "test_images/IMG-20250318-WA0011_jpg.rf.8194ad50f9e0fda2980aa35f3bd78cc5.jpg": {
+    "overall_status": "warning",
+    "issues": [
+      {"type": "misaligned", "severity": "low"}
+    ]
+  },
+  "test_images/IMG-20250318-WA0024_jpg.rf.d108c0bfa5d04bd0bab32276c302665e.jpg": {
+    "overall_status": "ok",
+    "issues": []
+  },
+  "test_images/IMG-20250318-WA0042_jpg.rf.ba1edd8b0e3c63c3a548bb59661111b4.jpg": {
+    "overall_status": "critical",
+    "issues": [
+      {"type": "empty_shelf", "severity": "high"}
+    ]
+  },
+  "test_images/test_367.jpg": {
+    "overall_status": "ok",
+    "issues": []
+  },
+  "test_images/test_424.jpg": {
+    "overall_status": "ok",
+    "issues": []
+  },
+  "test_images/test_754.jpg": {
+    "overall_status": "warning",
+    "issues": [
+      {"type": "empty_shelf", "severity": "medium"}
+    ]
+  },
+  "test_images/test_999.jpg": {
+    "overall_status": "critical",
+    "issues": [
+      {"type": "misaligned", "severity": "high"},
+      {"type": "damaged", "severity": "medium"}
+    ]
+  },
+  "test_images/test_2638.jpg": {
+    "overall_status": "critical",
+    "issues": [
+      {"type": "empty_shelf", "severity": "high"}
+    ]
+  },
+  "test_images/test_2641.jpg": {
+    "overall_status": "warning",
+    "issues": [
+      {"type": "empty_shelf", "severity": "medium"},
+      {"type": "misaligned", "severity": "low"}
+    ]
+  },
+  "test_images/test_2872.jpg": {
+    "overall_status": "critical",
+    "issues": [
+      {"type": "empty_shelf", "severity": "high"},
+      {"type": "misaligned", "severity": "high"}
+    ]
+  },
+  "test_images/test_2906.jpg": {
+    "overall_status": "warning",
+    "issues": [
+      {"type": "empty_shelf", "severity": "medium"}
+    ]
+  },
+  "test_images/train_834.jpg": {
+    "overall_status": "warning",
+    "issues": [
+      {"type": "empty_shelf", "severity": "medium"}
+    ]
+  },
+  "test_images/train_1093.jpg": {
+    "overall_status": "ok",
+    "issues": []
+  },
+  "test_images/train_2499.jpg": {
+    "overall_status": "ok",
+    "issues": []
+  },
+  "test_images/train_2673.jpg": {
+    "overall_status": "ok",
+    "issues": []
+  }
+}
